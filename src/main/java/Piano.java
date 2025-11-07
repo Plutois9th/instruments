@@ -6,7 +6,6 @@ public class Piano implements Playable {
     }
 
     public void startPlaying() {
-
         int count = InstrumentInfo.StringCount.PIANO.getCount();
         play(count);
     }
